@@ -1,7 +1,3 @@
-<img width="1080" height="2400" alt="Screenshot_20261214_213755" src="https://github.com/user-attachments/assets/e094c16f-102d-4eea-b801-a3079135eecc" />
-<img width="1080" height="2400" alt="Screenshot_20261214_213742" src="https://github.com/user-attachments/assets/256f3a3f-5b6b-47dc-b611-4868f856f13b" />
-<img width="1080" height="2400" alt="Screenshot_20261214_213727" src="https://github.com/user-attachments/assets/0d765ef9-cc6b-4e71-a02d-a9076c77103e" />
-<img width="1080" height="2400" alt="Screenshot_20261214_213508" src="https://github.com/user-attachments/assets/69648ea5-4b50-42b8-84ab-dc6adc597c47" />
 # 💰 Expense Tracker – Android Application
 
 **Expense Tracker** is an Android application developed using Kotlin and Jetpack Compose to provide a structured and user-friendly way to manage personal expenses.
@@ -159,3 +155,12 @@ Android Application Developer
 ---
 
 *Developed with Kotlin and modern Android development technologies.*
+
+## 📱 App Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e094c16f-102d-4eea-b801-a3079135eecc" width="180" alt="Expense Tracker Screen 1"/>
+  <img src="https://github.com/user-attachments/assets/256f3a3f-5b6b-47dc-b611-4868f856f13b" width="180" alt="Expense Tracker Screen 2"/>
+  <img src="https://github.com/user-attachments/assets/0d765ef9-cc6b-4e71-a02d-a9076c77103e" width="180" alt="Expense Tracker Screen 3"/>
+  <img src="https://github.com/user-attachments/assets/69648ea5-4b50-42b8-84ab-dc6adc597c47" width="180" alt="Expense Tracker Screen 4"/>
+</p>
